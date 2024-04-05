@@ -6,3 +6,8 @@ Created the project and started working on the openGL renderer. Added most boile
 
 ## 25 March - 31 March
 Had a group meeting to distribute the workload 
+
+## 1 April - 6 April
+Officially started working on our own divisions of the project.
+### Dilara
+I have fully designed the UI of the game modes and intermediate screens based on the requirements report as well as feedback from my teammates, and created some of the main JFrame classes.
