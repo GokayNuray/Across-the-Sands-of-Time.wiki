@@ -19,5 +19,5 @@ Added the Player class and FPSWeapon abstract class for the FPS gamemode. These 
 ### Furkan
 Added a temporary Vector3D class, a Player class that contains movement and weapon interaction methods, a Bullet class that simulates a bullet using the Vector3D class, and a Game class that will store the basic game loop. Fixed some errors in the FPSWeapon class.
 
-###Zeynep İdil
+**Zeynep İdil**
 Created the abstract character class and its subclasses for the five characters that player will use in the combat game mode. The character class contains the methods and variables each character will have while subclasses create the unique locations that the characters will play in.
