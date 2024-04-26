@@ -7,6 +7,9 @@ Created the project and started working on the openGL renderer. Added most boile
 ## 25 March - 31 March
 Had a group meeting to distribute the workload 
 
+### Gökay
+Implemented external model loading.
+
 ## 1 April - 7 April
 Officially started working on our own divisions of the project.
 ### Dilara
@@ -19,8 +22,19 @@ Added the Player class and FPSWeapon abstract class for the FPS gamemode. These 
 ### Furkan
 Added a temporary Vector3D class, a Player class that contains movement and weapon interaction methods, a Bullet class that simulates a bullet using the Vector3D class, and a Game class that will store the basic game loop. Fixed some errors in the FPSWeapon class.
 
-**Zeynep İdil**
+### Zeynep İdil
 
 Created the abstract character class and its subclasses for the five characters that player will use in the combat game mode. The character class contains the methods and variables each character will have while subclasses create the unique locations that the characters will play in.
 
+### Gökay
+Added methods for transforming the objects and creating a rectangular prism object with 2 points. Also did research for the server.
+
 ## 15 April - 21 April
+
+### Gökay
+Created the server on Google Cloud and added methods for connecting to it. A simple version of multiplayer is done which includes rendering other players on the server.
+
+## 22 April - 28 April
+
+### Gökay
+Created the database on the cloud server. Added login and register methods in the game and handling the user data on both the client and server.
