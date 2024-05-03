@@ -34,7 +34,15 @@ Added methods for transforming the objects and creating a rectangular prism obje
 ### Gökay
 Created the server on Google Cloud and added methods for connecting to it. A simple version of multiplayer is done which includes rendering other players on the server.
 
+**Zeynep İdil**
+
+Created the ability class for each character's special ability, armor class for three kinds of armors for the player in the combat mode. Created the player class for the user who will play the combat game.
+
 ## 22 April - 28 April
 
 ### Gökay
 Created the database on the cloud server. Added login and register methods in the game and handling the user data on both the client and server.
+
+**Zeynep İdil**
+
+Created the enemy class which contains the movement methods of the enemy objects and enemy subclasses for the fourth and the fifth characters. 
