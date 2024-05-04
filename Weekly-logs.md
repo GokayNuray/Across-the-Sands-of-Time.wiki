@@ -46,3 +46,8 @@ Created the database on the cloud server. Added login and register methods in th
 ### Zeynep İdil
 
 Created the enemy class which contains the movement methods of the enemy objects and enemy subclasses for the fourth and the fifth characters. 
+
+## 29 April - 5 May
+
+### Furkan
+Created the fpsModeServer class that implements the ServerListener interface. Fixed some issues and added new methods to the Bullet and Player classes.
