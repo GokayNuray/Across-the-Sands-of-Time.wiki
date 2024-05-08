@@ -6,7 +6,8 @@ Created the project and started working on the openGL renderer. Added most boile
 
 ## 25 March - 31 March
 Had a group meeting to distribute the workload 
-
+### Yağmur
+Determining how many classes there will be, grouping classes and task distribution
 ### Gökay
 Implemented external model loading.
 
@@ -26,6 +27,7 @@ Added a temporary Vector3D class, a Player class that contains movement and weap
 
 Created the abstract character class and its subclasses for the five characters that player will use in the combat game mode. The character class contains the methods and variables each character will have while subclasses create the unique locations that the characters will play in.
 
+
 ### Gökay
 Added methods for transforming the objects and creating a rectangular prism object with 2 points. Also did research for the server.
 
@@ -37,7 +39,8 @@ Created the server on Google Cloud and added methods for connecting to it. A sim
 ### Zeynep İdil
 
 Created the ability class for each character's special ability, armor class for three kinds of armors for the player in the combat mode. Created the player class for the user who will play the combat game.
-
+### Yağmur
+Created location class and its subclasses and grouping them specifically for each character
 ## 22 April - 28 April
 
 ### Gökay
@@ -46,7 +49,8 @@ Created the database on the cloud server. Added login and register methods in th
 ### Zeynep İdil
 
 Created the enemy class which contains the movement methods of the enemy objects and enemy subclasses for the fourth and the fifth characters. 
-
+### Yağmur
+Created character class and player class which represents the player and character's subclasses and assigning them to their own battle locations
 ## 29 April - 5 May
 
 ### Furkan
