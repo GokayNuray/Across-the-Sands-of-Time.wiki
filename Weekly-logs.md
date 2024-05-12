@@ -61,7 +61,7 @@ I have finished the CharacterCollection frame outlines and fixed constructors of
 ### Furkan
 Finalised the bullet-player interaction methods, player movement and rotation methods, fixed and made additions to pre-existing methods.
 ### Dilara
-I have gone through all of the Combat mode back-end codes and have fixed/enhanced necessary edits for compatibility with the UI and data storage in our servers. Minor fixes regarding naming of the items, classes, characters and comments were applied for better readibility. ShopFrame and UpgradeShopFrame classes were finalised by adding all of the necessary data-retrieving methods as well as outlooks as per the previous reports and decisions by the teammates. 
+I have gone through all of the Combat mode back-end codes and have fixed/enhanced necessary edits for compatibility with the UI and data storage in our servers. Minor fixes regarding naming of the items, classes, characters and comments were applied for better readibility. ShopFrame and UpgradeShopFrame classes were finalised by adding all of the necessary data-retrieving methods as well as outlooks as per the previous reports and decisions by the teammates. Image creation and editing necessary for a more advanced UI design were finished and implemented, occassionally with the help of friends and AI generators.
 
 ## 12 May - 18 May
 ### Dilara
