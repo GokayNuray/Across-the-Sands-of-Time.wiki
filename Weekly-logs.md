@@ -54,8 +54,15 @@ Minor fixes on the currently existing UI classes as well as creating a LobbyFram
 ## 29 April - 5 May
 ### Furkan
 Created the fpsModeServer class that implements the ServerListener interface. Fixed some issues and added new methods to the Bullet and Player classes.
+### Dilara
+I have finished the CharacterCollection frame outlines and fixed constructors of common UI classes. All of the necessary classes for UI frames/panels were created for future completion. EndGame frame outlines for both modes were finalised. LeaderboardFrame was fixed. Minor fixes in the back-end combat mode classes for compatibility with our UI.
 
 ## 6 May- 12 May
-
 ### Furkan
 Finalised the bullet-player interaction methods, player movement and rotation methods, fixed and made additions to pre-existing methods.
+### Dilara
+I have gone through all of the Combat mode back-end codes and have fixed/enhanced necessary edits for compatibility with the UI and data storage in our servers. Minor fixes regarding naming of the items, classes, characters and comments were applied for better readibility. ShopFrame and UpgradeShopFrame classes were finalised by adding all of the necessary data-retrieving methods as well as outlooks as per the previous reports and decisions by the teammates. 
+
+## 6 May- 12 May
+### Dilara
+InGame frames for both game modes were created, and, of course, finalised over the course of the week. Necessary testings as per the backend part of the game as well as UI-related concerns were done and fixes/enhancements were made accordingly.
