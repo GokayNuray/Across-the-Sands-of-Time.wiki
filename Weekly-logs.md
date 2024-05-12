@@ -65,5 +65,6 @@ Finalised the bullet-player interaction methods, player movement and rotation me
 I have gone through all of the Combat mode back-end codes and have fixed/enhanced necessary edits for compatibility with the UI and data storage in our servers. Minor fixes regarding naming of the items, classes, characters and comments were applied for better readibility. ShopFrame and UpgradeShopFrame classes were finalised by adding all of the necessary data-retrieving methods as well as outlooks as per the previous reports and decisions by the teammates. Image creation and editing necessary for a more advanced UI design were finished and implemented, occassionally with the help of friends and AI generators.
 
 ## 12 May - 18 May
+Last group meeting to decide what to do for the demo and make final touches.
 ### Dilara
 InGame frames for both game modes were created, and, of course, finalised over the course of the week. Necessary testings as per the backend part of the game as well as UI-related concerns were done and fixes/enhancements were made accordingly.
