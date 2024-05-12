@@ -55,3 +55,8 @@ Created character class and player class which represents the player and charact
 
 ### Furkan
 Created the fpsModeServer class that implements the ServerListener interface. Fixed some issues and added new methods to the Bullet and Player classes.
+
+## 6 May- 12 May
+
+### Furkan
+Finalised the bullet-player interaction methods, player movement and rotation methods, fixed and made additions to pre-existing methods.
