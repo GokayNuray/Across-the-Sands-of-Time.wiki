@@ -58,6 +58,7 @@ Created the fpsModeServer class that implements the ServerListener interface. Fi
 I have finished the CharacterCollection frame outlines and fixed constructors of common UI classes. All of the necessary classes for UI frames/panels were created for future completion. EndGame frame outlines for both modes were finalised. LeaderboardFrame was fixed. Minor fixes in the back-end combat mode classes for compatibility with our UI.
 
 ## 6 May- 12 May
+Group meeting to fix connections between classes and UI's.
 ### Furkan
 Finalised the bullet-player interaction methods, player movement and rotation methods, fixed and made additions to pre-existing methods.
 ### Dilara
