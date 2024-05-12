@@ -1,6 +1,7 @@
 # Weekly logs for the project
 
 ## 18 March - 24 March
+We decided that Gökay creates the project repository and organise the folders on which we will put work in the upcoming weeks.
 ### Gökay
 Created the project and started working on the openGL renderer. Added most boilerplate code which allows rendering simple objects and moving the camera
 
