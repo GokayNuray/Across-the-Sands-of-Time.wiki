@@ -32,6 +32,7 @@ Finished the templates for many common UI classes, including GameSelectionMenu, 
 Added methods for transforming the objects and creating a rectangular prism object with 2 points. Also did research for the server.
 
 ## 15 April - 21 April
+Group members were assigned to finish the planning of their own parts of implementation as per the upcoming report deadline.
 ### Gökay
 Created the server on Google Cloud and added methods for connecting to it. A simple version of multiplayer is done which includes rendering other players on the server.
 ### Dilara
@@ -52,6 +53,7 @@ Created character class and player class which represents the player and charact
 Minor fixes on the currently existing UI classes as well as creating a LobbyFrame for the FPS mode as per the suggestion on the first version of our UI Design report. Detailed Design report finalised as per the contributions of our respective group members.
 
 ## 29 April - 5 May
+Each group member submitted their own version of design reports. Gökay and Dilara put them together by adding the necessary connections for the creation of UML diagrams and written sections.
 ### Furkan
 Created the fpsModeServer class that implements the ServerListener interface. Fixed some issues and added new methods to the Bullet and Player classes.
 ### Dilara
