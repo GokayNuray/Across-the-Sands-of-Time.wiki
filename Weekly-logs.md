@@ -43,7 +43,8 @@ Created the ability class for each character's special ability, armor class for 
 ### Yağmur
 Created location class and its subclasses and grouping them specifically for each character
 
-## 22 April - 28 Apri
+## 22 April - 28 April
+Each group member submitted their own version of design reports. Gökay and Dilara put them together by adding the necessary connections for the creation of UML diagrams and written sections.
 ### Gökay
 Created the database on the cloud server. Added login and register methods in the game and handling the user data on both the client and server.
 ### Zeynep İdil
@@ -54,7 +55,6 @@ Created character class and player class which represents the player and charact
 Minor fixes on the currently existing UI classes as well as creating a LobbyFrame for the FPS mode as per the suggestion on the first version of our UI Design report. Detailed Design report finalised as per the contributions of our respective group members.
 
 ## 29 April - 5 May
-Each group member submitted their own version of design reports. Gökay and Dilara put them together by adding the necessary connections for the creation of UML diagrams and written sections.
 ### Furkan
 Created the fpsModeServer class that implements the ServerListener interface. Fixed some issues and added new methods to the Bullet and Player classes.
 ### Dilara
