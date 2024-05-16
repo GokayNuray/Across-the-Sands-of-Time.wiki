@@ -17,8 +17,8 @@ The narrative threads the two experiences together. You'll take on the role of o
 Developed using the OpenGL library, the FPS mode boasts custom-made game mechanics and physics, ensuring a smooth and engaging experience.
 ### 2D Combat/Adventure Mode: 
 Hand-drawn characters and AI-generated backgrounds create a visually distinct world. Turn-based combat mechanics offer a strategic layer to the gameplay.
-Game Selection Interface: The user-friendly interface, built with the Swing library, allows you to seamlessly switch between the FPS and combat/adventure modes, view leaderboards, and track your progress.
-Persistent Data Storage: Google Cloud acts as the backbone, storing user login information, game progress, and leaderboard data, ensuring a seamless experience across sessions.
+### Game Selection Interface: The user-friendly interface, built with the Swing library, allows you to seamlessly switch between the FPS and combat/adventure modes, view leaderboards, and track your progress.
+### Persistent Data Storage: Google Cloud acts as the backbone, storing user login information, game progress, and leaderboard data, ensuring a seamless experience across sessions.
 Join the Adventure!
 
 Whether you crave the adrenaline rush of FPS combat or the strategic depth of turn-based battles, "Across the Sands of Time" offers something for everyone. Stay tuned for updates on how to join the beta testing phase and be among the first to experience this groundbreaking fusion of genres!
