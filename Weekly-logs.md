@@ -70,4 +70,4 @@ I have gone through all of the Combat mode back-end codes and have fixed/enhance
 ## 12 May - 18 May
 Last group meeting to decide what to do for the demo and make final touches.
 ### Dilara
-InGame frames for both game modes were created, and, of course, finalised over the course of the week. Necessary testings as per the backend part of the game as well as UI-related concerns were done and fixes/enhancements were made accordingly. I have added the character stories as a pop up for every character's first interaction in the game. I have also modified the ReadME page as well as adding a WikiHow for the game.
+InGame frames for both game modes were created, and, of course, finalised over the course of the week. Necessary testings as per the backend part of the game as well as UI-related concerns were done and fixes/enhancements were made accordingly. I have implemented an on-death frame for necessary actions on users' deaths. I have added the character stories as a pop up for every character's first interaction in the game. I have also modified the ReadME page as well as adding a WikiHow for the game.
