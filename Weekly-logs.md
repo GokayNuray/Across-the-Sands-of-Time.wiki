@@ -13,6 +13,8 @@ Determining how many classes there will be, grouping classes and task distributi
 Implemented external model loading.
 ### Dilara
 Started designing the main outlines and UI of the game modes.
+### Zeynep İdil
+Deciding the what the character enemies, locations and the items will be.
 
 
 ## 1 April - 7 April
