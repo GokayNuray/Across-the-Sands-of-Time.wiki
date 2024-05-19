@@ -57,6 +57,8 @@ Created character class and player class which represents the player and charact
 Minor fixes on the currently existing UI classes as well as creating a LobbyFrame for the FPS mode as per the suggestion on the first version of our UI Design report. Detailed Design report finalised as per the contributions of our respective group members.
 
 ## 29 April - 5 May
+### Gökay
+Created the rest of the server commands and server listener interfaces. Fixed many things in the combat game.
 ### Furkan
 Created the fpsModeServer class that implements the ServerListener interface. Fixed some issues and added new methods to the Bullet and Player classes.
 ### Dilara
@@ -64,6 +66,8 @@ I have finished the CharacterCollection frame outlines and fixed constructors of
 
 ## 6 May- 12 May
 Group meeting to fix connections between classes and UI's.
+### Gökay
+Added animations to the FPS game. Small additions to combat game such as communicating with UI.
 ### Furkan
 Finalised the bullet-player interaction methods, player movement and rotation methods, fixed and made additions to pre-existing methods.
 ### Dilara
@@ -71,5 +75,7 @@ I have gone through all of the Combat mode back-end codes and have fixed/enhance
 
 ## 12 May - 18 May
 Last group meeting to decide what to do for the demo and make final touches.
+### Gökay
+There is not enough place to explain everything. I spent tens of hours to fix everything, do final changes and fixes. I found models, worlds helped my friends in their parts. I also found a way to export our project into an executable file.
 ### Dilara
 InGame frames for both game modes were created, and, of course, finalised over the course of the week. Necessary testings as per the backend part of the game as well as UI-related concerns were done and fixes/enhancements were made accordingly. I have implemented an on-death frame for necessary actions on users' deaths. I have added the character stories as a pop up for every character's first interaction in the game. I have also modified the ReadME page as well as adding a WikiHow for the game.
